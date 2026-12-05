@@ -1,17 +1,30 @@
 # BI Dashboard Portfolio
 
-Open `index.html` in a browser to preview the portfolio. It features the Northstar Commerce Tableau case study, the Submission Flow redesign, and three individual dashboard examples. Images open at full resolution.
+Business intelligence dashboards designed to make performance easy to read and investigate. The featured Tableau project below uses a fictional commerce scenario and synthetic data.
 
-## Northstar Commerce
+## Northstar Commerce · Revenue and Plan Performance
 
-The [case study](northstar-commerce.html) includes exported images of both dashboards and a [packaged Tableau workbook](downloads/northstar-commerce-executive-demo.twbx). The `.twbx` contains the workbook and four synthetic CSV data sources, so it can be opened without reconnecting local files. Use Tableau Desktop or Tableau Reader to explore its filters and navigation.
+**Tableau Desktop · Dec 2024–Nov 2026 · 5 regions**
 
-The executive dashboard covers Dec 2024–Nov 2026. The July 2026 gap mark is calculated from actual and planned net revenue and responds to the Region filter. The revenue axis includes zero. The deep dive pairs actual bars with plan ticks, a linked detail table, and a gross-to-net waterfall.
+The executive overview answers three questions: How did net revenue perform against plan? Where did the shortfall come from? What happened in July 2026? A linked deep dive connects regional comparisons with category and channel detail and a gross-to-net waterfall.
 
-The other dashboard layouts were developed in Visiology and reconstructed with fictional scenarios and synthetic data. All PNGs are static previews.
+![Northstar Commerce executive overview: four KPIs, monthly actual versus plan, and regional variance](assets/northstar-overview.png)
 
-## GitHub Pages
+| Headline metric | Result |
+| --- | ---: |
+| Plan attainment | 98.0% |
+| Net revenue | $5.57M |
+| Variance to plan | −$113.02K |
+| Gross margin | 35.5% |
 
-1. Put the contents of this folder at the root of a dedicated GitHub repository.
-2. In **Settings → Pages**, choose **Deploy from a branch** as the source.
-3. Select your default branch and **/ (root)**, then save. Open the URL displayed in **Settings → Pages** once deployment completes.
+The monthly chart uses a shared, zero-based revenue axis. A red data-driven mark highlights the July 2026 plan gap and responds to the region filter. The July dashboard shows actual bars beside plan ticks, variance labels, a linked detail table, and a gross-to-net waterfall.
+
+![July 2026 deep dive: actual versus plan by region, revenue detail, and waterfall](assets/northstar-july-deep-dive.png)
+
+**[View the case study](https://kotovmaximy.github.io/bi-dashboard-portfolio/northstar-commerce.html)** · **[Download the packaged Tableau workbook](downloads/northstar-commerce-executive-demo.twbx)**
+
+The `.twbx` includes the workbook and four CSV sources, so it opens without reconnecting local files. Use Tableau Desktop or Tableau Reader to explore the filters and navigation. The screenshots are static previews. All company names, transactions, plans, and results in this case are fictional.
+
+## Other dashboard work
+
+The [portfolio site](https://kotovmaximy.github.io/bi-dashboard-portfolio/) also presents a Submission Flow redesign and three Visiology dashboard examples. Those layouts use fictional scenarios and synthetic data.
