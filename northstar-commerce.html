@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Northstar Commerce: a Tableau executive revenue dashboard case study with a packaged workbook and synthetic data.">
+  <title>Northstar Commerce · Tableau case study</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="site-title" href="index.html">BI Dashboard Portfolio</a>
+      <nav aria-label="Portfolio">
+        <a href="index.html">All projects</a>
+        <a href="#overview">Overview</a>
+        <a href="#deep-dive">Deep dive</a>
+        <a href="#workbook">Workbook</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="case-hero">
+      <div class="wrap">
+        <p class="case-kicker">Tableau · Executive reporting · Synthetic data</p>
+        <h1>Northstar Commerce</h1>
+        <p class="case-lede">An executive revenue review that connects performance against plan with a regional investigation of a specific month.</p>
+        <div class="case-actions">
+          <a class="primary-link" href="downloads/northstar-commerce-executive-demo.twbx" download>Download Tableau workbook</a>
+          <a class="secondary-link" href="#overview">Explore the case</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap case-section" aria-labelledby="brief-title">
+      <div class="case-intro">
+        <div>
+          <p class="eyebrow">The brief</p>
+          <h2 id="brief-title">From the headline to the cause</h2>
+        </div>
+        <p>Leaders need to know whether net revenue met plan, how the gap evolved, and which regions contributed to it. The overview makes the answer visible in seconds; the July 2026 page supports a closer look by region, category, and channel.</p>
+      </div>
+      <dl class="case-facts">
+        <div><dt>Period</dt><dd>Dec 2024–Nov 2026</dd></div>
+        <div><dt>Scope</dt><dd>5 regions · 24 months</dd></div>
+        <div><dt>Tool</dt><dd>Tableau Desktop</dd></div>
+        <div><dt>Data</dt><dd>Fictional commerce scenario</dd></div>
+      </dl>
+    </section>
+
+    <section class="case-band" id="overview" aria-labelledby="overview-title">
+      <div class="wrap case-section">
+        <div class="case-intro">
+          <div>
+            <p class="eyebrow">01 / Overview</p>
+            <h2 id="overview-title">Performance at a glance</h2>
+          </div>
+          <p>Four KPI cards establish the context. The monthly chart keeps its revenue axis at zero and places actual and plan on the same scale. A red mark shows the July 2026 gap; it recalculates when the region filter changes.</p>
+        </div>
+        <figure class="case-figure">
+          <a href="assets/northstar-overview.png" target="_blank" rel="noopener" aria-label="Open full-resolution Northstar executive overview">
+            <img src="assets/northstar-overview.png" width="1588" height="851" alt="Executive overview showing plan attainment 98.0%, net revenue $5.57 million, variance minus $113.02 thousand, gross margin 35.5%, monthly actual versus plan, and cumulative regional variance.">
+          </a>
+          <figcaption>Executive Overview · open the image to inspect labels at full size</figcaption>
+        </figure>
+        <dl class="case-notes">
+          <div><dt>Read the result</dt><dd>$5.57M net revenue against a $5.68M plan: 98.0% attainment and a $113.02K shortfall over the period.</dd></div>
+          <div><dt>Keep comparisons honest</dt><dd>The monthly revenue axis begins at zero, so the distance between the two lines does not exaggerate modest differences.</dd></div>
+          <div><dt>Focus the investigation</dt><dd>The July marker measures the actual-to-plan gap from the data, while the regional bars show each region’s cumulative contribution.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="wrap case-section" id="deep-dive" aria-labelledby="deep-title">
+      <div class="case-intro">
+        <div>
+          <p class="eyebrow">02 / Deep dive</p>
+          <h2 id="deep-title">Investigate July 2026</h2>
+        </div>
+        <p>The second dashboard pairs actual revenue bars with plan ticks and variance labels. Selecting a region narrows the detail table; the gross-to-net waterfall reconciles gross sales, discounts, returns, and net revenue.</p>
+      </div>
+      <figure class="case-figure">
+        <a href="assets/northstar-july-deep-dive.png" target="_blank" rel="noopener" aria-label="Open full-resolution July 2026 deep dive">
+          <img src="assets/northstar-july-deep-dive.png" width="1600" height="900" loading="lazy" alt="July 2026 detail dashboard with actual revenue bars and plan ticks for five regions, a category and channel detail table, and a gross-to-net waterfall ending at $242,420.">
+        </a>
+        <figcaption>July 2026 Deep Dive · click a region in Tableau to filter the detail table</figcaption>
+      </figure>
+    </section>
+
+    <section class="case-band" id="workbook" aria-labelledby="workbook-title">
+      <div class="wrap case-section">
+        <div class="case-intro">
+          <div>
+            <p class="eyebrow">Open the work</p>
+            <h2 id="workbook-title">Explore the packaged workbook</h2>
+          </div>
+          <p>The <code>.twbx</code> file includes the Tableau workbook and four CSV sources. Open it in Tableau Desktop or Tableau Reader to use the filters and navigation. The images above are static previews.</p>
+        </div>
+        <a class="download-card" href="downloads/northstar-commerce-executive-demo.twbx" download>
+          <strong>Download Northstar Commerce · Executive Demo</strong>
+          <span>Packaged Tableau workbook · 2.7 MB</span>
+        </a>
+        <p class="case-footnote">All company names, transactions, plans, and results in this case are fictional. Figures illustrate dashboard design and analytical workflow.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><a href="index.html">← Back to all projects</a></div>
+  </footer>
+</body>
+</html>
