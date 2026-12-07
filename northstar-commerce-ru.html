@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Кейс Northstar Commerce: BI-дашборды Tableau для анализа выручки, выполнения плана и отклонений по регионам.">
+  <title>Northstar Commerce · кейс Tableau</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" hreflang="en" href="northstar-commerce.html">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="site-title" href="index-ru.html">Портфолио BI-дашбордов</a>
+      <nav aria-label="Навигация по кейсу">
+        <a href="index-ru.html">Все проекты</a>
+        <a href="#overview">Обзор</a>
+        <a href="#deep-dive">Детальный анализ</a>
+        <a href="#workbook">Файл Tableau</a>
+      </nav>
+      <div class="lang-switch" aria-label="Язык">
+        <a href="northstar-commerce.html" lang="en">EN</a>
+        <a href="northstar-commerce-ru.html" lang="ru" aria-current="page">RU</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="case-hero">
+      <div class="wrap">
+        <p class="case-kicker">Tableau · отчёт для руководства · вымышленные данные</p>
+        <h1>Northstar Commerce</h1>
+        <p class="case-lede">Дашборд связывает общую картину выполнения плана по выручке с анализом причин отклонения по регионам и конкретному месяцу.</p>
+        <div class="case-actions">
+          <a class="primary-link" href="downloads/northstar-commerce-executive-demo.twbx" download>Скачать книгу Tableau</a>
+          <a class="secondary-link" href="#overview">Изучить кейс</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap case-section" aria-labelledby="brief-title">
+      <div class="case-intro">
+        <div>
+          <p class="eyebrow">Задача</p>
+          <h2 id="brief-title">От итогового показателя к причине</h2>
+        </div>
+        <p>Руководителю нужно быстро понять, достигнута ли цель по чистой выручке, когда возникло отставание и какие регионы внесли в него наибольший вклад. Главная страница даёт ответ за несколько секунд; страница за июль 2026 года позволяет проверить результат на уровне региона, категории и канала.</p>
+      </div>
+      <dl class="case-facts">
+        <div><dt>Период</dt><dd>Дек. 2024 — ноя. 2026</dd></div>
+        <div><dt>Охват</dt><dd>5 регионов · 24 месяца</dd></div>
+        <div><dt>Инструмент</dt><dd>Tableau Desktop</dd></div>
+        <div><dt>Данные</dt><dd>Вымышленная торговая компания</dd></div>
+      </dl>
+    </section>
+
+    <section class="case-band" id="overview" aria-labelledby="overview-title">
+      <div class="wrap case-section">
+        <div class="case-intro">
+          <div>
+            <p class="eyebrow">01 / Обзор</p>
+            <h2 id="overview-title">Результат за несколько секунд</h2>
+          </div>
+          <p>Четыре KPI дают контекст. На помесячном графике факт и план показаны в одной шкале, которая начинается с нуля. Красная отметка выделяет разницу за июль 2026 года и пересчитывается при выборе региона.</p>
+        </div>
+        <figure class="case-figure">
+          <a href="assets/northstar-overview.png" target="_blank" rel="noopener" aria-label="Открыть обзорный дашборд Northstar Commerce в полном размере">
+            <img src="assets/northstar-overview.png" width="1588" height="851" alt="Обзорный дашборд: выполнение плана 98,0%, чистая выручка 5,57 млн долларов, отклонение минус 113,02 тыс. долларов, валовая маржа 35,5%, помесячная динамика и отклонение по регионам.">
+          </a>
+          <figcaption>Executive Overview · откройте изображение, чтобы рассмотреть подписи</figcaption>
+        </figure>
+        <dl class="case-notes">
+          <div><dt>Итог</dt><dd>Чистая выручка — $5,57 млн при плане $5,68 млн: выполнение 98,0%, отставание за весь период — $113,02 тыс.</dd></div>
+          <div><dt>Честное сравнение</dt><dd>Шкала помесячной выручки начинается с нуля, поэтому небольшой разрыв между линиями визуально не преувеличен.</dd></div>
+          <div><dt>Точка для анализа</dt><dd>Отметка июля измеряет разницу между фактом и планом за месяц, а столбцы регионов — их накопленный вклад за весь период.</dd></div>
+        </dl>
+        <div class="chart-guide">
+          <h3>Что показывает каждый график</h3>
+          <dl>
+            <div><dt>Карточки KPI и мини-графики</dt><dd>Выполнение плана и отклонение отвечают, достигнута ли цель; выручка показывает масштаб; валовая маржа добавляет показатель доходности. Мини-графики помогают увидеть изменение во времени.</dd></div>
+            <div><dt>Помесячный факт и план</dt><dd>Две линии показывают, когда результаты разошлись с ожиданиями. Красная отметка измеряет недовыполнение плана в июле. Это помогает выбрать месяц для расследования.</dd></div>
+            <div><dt>Накопленное отклонение по регионам</dt><dd>Столбцы суммируют разницу между фактом и планом за 24 месяца. Они показывают, какие регионы сформировали общий результат; период здесь отличается от июльской детализации ниже.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap case-section" id="deep-dive" aria-labelledby="deep-title">
+      <div class="case-intro">
+        <div>
+          <p class="eyebrow">02 / Детальный анализ</p>
+          <h2 id="deep-title">Разбор июля 2026 года</h2>
+        </div>
+        <p>Второй дашборд сравнивает фактическую выручку каждого региона с отметкой плана и подписывает отклонение. Выбор региона сужает таблицу деталей. Водопад показывает переход от валовой выручки к чистой через скидки и возвраты.</p>
+      </div>
+      <figure class="case-figure">
+        <a href="assets/northstar-july-deep-dive.png" target="_blank" rel="noopener" aria-label="Открыть детальный дашборд за июль 2026 года в полном размере">
+          <img src="assets/northstar-july-deep-dive.png" width="1600" height="900" loading="lazy" alt="Детальный дашборд за июль 2026 года: факт и план по пяти регионам, таблица по категориям и каналам, водопад выручки с итогом $242 420.">
+        </a>
+        <figcaption>July 2026 Deep Dive · в Tableau нажатие на регион фильтрует таблицу</figcaption>
+      </figure>
+      <div class="chart-guide">
+        <h3>Что показывает каждый элемент</h3>
+        <dl>
+          <div><dt>Факт и план по регионам</dt><dd>Синий столбец — фактическая чистая выручка, серая риска — план, подпись — отклонение. Можно отличить большой объём продаж от успешного выполнения плана и найти источник июльского отставания.</dd></div>
+          <div><dt>Таблица выручки</dt><dd>Строки по месяцу, региону, категории и каналу позволяют проверить итог на уровне сегментов и найти конкретные причины отклонения.</dd></div>
+          <div><dt>Водопад от валовой к чистой выручке</dt><dd>Показывает, как скидки и возвраты уменьшают валовую выручку до чистой. Это сверка составляющих выручки, а не расчёт прибыли.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="case-band" id="workbook" aria-labelledby="workbook-title">
+      <div class="wrap case-section">
+        <div class="case-intro">
+          <div>
+            <p class="eyebrow">Открыть проект</p>
+            <h2 id="workbook-title">Книга Tableau с данными</h2>
+          </div>
+          <p>Файл <code>.twbx</code> содержит книгу Tableau и четыре источника CSV. Откройте его в Tableau Desktop или Tableau Reader, чтобы воспользоваться фильтрами и переходами. Изображения выше — статичные превью.</p>
+        </div>
+        <a class="download-card" href="downloads/northstar-commerce-executive-demo.twbx" download>
+          <strong>Скачать Northstar Commerce · Executive Demo</strong>
+          <span>Книга Tableau с данными · 2,7 МБ</span>
+        </a>
+        <p class="case-footnote">Компания, операции, планы и результаты в этом кейсе вымышлены. Показатели иллюстрируют проектирование дашборда и ход аналитического исследования.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><a href="index-ru.html">← Вернуться ко всем проектам</a></div>
+  </footer>
+</body>
+</html>

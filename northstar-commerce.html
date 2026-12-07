@@ -6,6 +6,7 @@
   <meta name="description" content="Northstar Commerce: a Tableau executive revenue dashboard case study with a packaged workbook and synthetic data.">
   <title>Northstar Commerce · Tableau case study</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" hreflang="ru" href="northstar-commerce-ru.html">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -18,6 +19,10 @@
         <a href="#deep-dive">Deep dive</a>
         <a href="#workbook">Workbook</a>
       </nav>
+      <div class="lang-switch" aria-label="Language">
+        <a href="northstar-commerce.html" lang="en" aria-current="page">EN</a>
+        <a href="northstar-commerce-ru.html" lang="ru">RU</a>
+      </div>
     </div>
   </header>
 
@@ -70,6 +75,14 @@
           <div><dt>Keep comparisons honest</dt><dd>The monthly revenue axis begins at zero, so the distance between the two lines does not exaggerate modest differences.</dd></div>
           <div><dt>Focus the investigation</dt><dd>The July marker measures the actual-to-plan gap from the data, while the regional bars show each region’s cumulative contribution.</dd></div>
         </dl>
+        <div class="chart-guide">
+          <h3>How to read the overview</h3>
+          <dl>
+            <div><dt>KPI cards and sparklines</dt><dd>Attainment and variance answer whether the plan was met; net revenue gives scale; gross margin adds a profitability signal. The small trends show whether each headline is stable or changing.</dd></div>
+            <div><dt>Monthly actual vs. plan</dt><dd>Two lines show when performance diverged, not just the final total. The red July marker measures that month’s shortfall. It helps decide which month deserves investigation.</dd></div>
+            <div><dt>Cumulative variance by region</dt><dd>Bars aggregate the full 24-month difference between actual and plan by region. They identify where the total shortfall accumulated; this is a different period from the July detail below.</dd></div>
+          </dl>
+        </div>
       </div>
     </section>
 
@@ -87,6 +100,14 @@
         </a>
         <figcaption>July 2026 Deep Dive · click a region in Tableau to filter the detail table</figcaption>
       </figure>
+      <div class="chart-guide">
+        <h3>How to read the July deep dive</h3>
+        <dl>
+          <div><dt>Actual vs. plan by region</dt><dd>Each blue bar is actual net revenue, the gray tick is the plan, and the label is the variance. It separates revenue size from plan attainment and shows which region drove the July gap.</dd></div>
+          <div><dt>Revenue detail table</dt><dd>Month, region, category, and channel rows let an analyst trace a regional result to specific segments and verify the numbers behind the chart.</dd></div>
+          <div><dt>Gross-to-net waterfall</dt><dd>It reconciles gross revenue with discounts and returns to reach net revenue. This explains where value was deducted; it is not a profit calculation.</dd></div>
+        </dl>
+      </div>
     </section>
 
     <section class="case-band" id="workbook" aria-labelledby="workbook-title">

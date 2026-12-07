@@ -1,5 +1,7 @@
 # BI Dashboard Portfolio
 
+[English website](https://kotovmaximy.github.io/bi-dashboard-portfolio/) · [Портфолио на русском](https://kotovmaximy.github.io/bi-dashboard-portfolio/index-ru.html)
+
 Business intelligence dashboards designed to make performance easy to read and investigate. The featured Tableau project below uses a fictional commerce scenario and synthetic data.
 
 ## Northstar Commerce · Revenue and Plan Performance
@@ -21,7 +23,7 @@ The monthly chart uses a shared, zero-based revenue axis. A red data-driven mark
 
 ![July 2026 deep dive: actual versus plan by region, revenue detail, and waterfall](assets/northstar-july-deep-dive.png)
 
-**[View the case study](https://kotovmaximy.github.io/bi-dashboard-portfolio/northstar-commerce.html)** · **[Download the packaged Tableau workbook](downloads/northstar-commerce-executive-demo.twbx)**
+**[View the case study](https://kotovmaximy.github.io/bi-dashboard-portfolio/northstar-commerce.html)** · **[Читать кейс на русском](https://kotovmaximy.github.io/bi-dashboard-portfolio/northstar-commerce-ru.html)** · **[Download the packaged Tableau workbook](downloads/northstar-commerce-executive-demo.twbx)**
 
 The `.twbx` includes the workbook and four CSV sources, so it opens without reconnecting local files. Use Tableau Desktop or Tableau Reader to explore the filters and navigation. The screenshots are static previews. All company names, transactions, plans, and results in this case are fictional.
 
