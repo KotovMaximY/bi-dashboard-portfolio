@@ -18,7 +18,7 @@
         <a href="index.html">All projects</a>
         <a href="#overview">Overview</a>
         <a href="#deep-dive">Deep dive</a>
-        <a href="#profit">Profit</a> <a href="#workbook">Workbook</a>
+        <a href="#profit">Profit</a> <a href="#tableau-mix">Mix</a> <a href="#workbook">Workbook</a>
       </nav>
       <div class="lang-switch" aria-label="Language">
         <a href="northstar-commerce.html" lang="en" aria-current="page">EN</a>
@@ -35,7 +35,7 @@
         <p class="case-lede">Over 24 months, net revenue reached 98% of plan and gross profit reached 93.7%. A closer look at July shows how sales and margin contributed to the shortfall.</p>
         <div class="case-actions">
           <a class="primary-link" href="downloads/northstar-commerce-executive-demo.twbx" download>Download Tableau workbook</a>
-          <a class="secondary-link" href="#profit">Explore profit drivers online</a>
+          <a class="secondary-link" href="#tableau-mix">See the scenario</a>
         </div>
       </div>
     </section>
@@ -117,6 +117,17 @@
       <p>Returns are assigned to the order month. Gross profit is net revenue less cost of goods sold, adjusted for recovered costs. Open Profit drivers in Tableau and select a region to compare the same July data.</p></details>
     </section>
 
+    <section id="tableau-mix" class="wrap case-section">
+      <p class="eyebrow">04 / Sales mix · Tableau</p>
+      <h2>What if gross margin rises by five points?</h2>
+      <p>Electronics generated 34.9% of July revenue but only 19.3% of gross profit. Apparel led on profit. Switch Revenue to Gross profit on the Mix tab to re-rank the Pareto chart and compare the three sales channels.</p>
+      <figure class="case-figure"><a href="assets/northstar-mix.jpg" target="_blank" rel="noopener"><img src="assets/northstar-mix.jpg" width="1536" height="864" alt="Pareto, channel profit mix and regional margin simulation"></a><figcaption>Gross profit · +5 pp · July 2026</figcaption></figure>
+      <p>The lower chart holds revenue constant. A five-point margin lift across all regions reduces the gross profit shortfall from $19,258 to $7,137. Latin America would still have the largest shortfall.</p>
+      <div class="case-actions"><a class="primary-link" href="downloads/northstar-commerce-executive-demo.twbx" download>Download workbook</a></div>
+      <h3>Metric reconciliation</h3>
+      <p>Returns are aggregated by sales line before joining. The 80,000 sales lines are grouped by month, region, category and channel to match each plan row once. The SQL check covers 2,160 combinations over 24 months.</p>
+      <p><a href="https://github.com/KotovMaximY/bi-dashboard-portfolio/blob/main/review.sql">SQL data mart</a> · <a href="https://github.com/KotovMaximY/bi-dashboard-portfolio/blob/main/verify.py">Checks and Pareto calculation</a></p>
+    </section>
     <section class="case-band" id="workbook" aria-labelledby="workbook-title">
       <div class="wrap case-section">
         <div class="case-intro">
@@ -127,7 +138,7 @@
           <p>The <code>.twbx</code> file includes the Tableau workbook and four CSV sources. Open it in Tableau Desktop or Tableau Reader to use the filters and navigation. The images above are static previews.</p>
         </div>
         <a class="download-card" href="downloads/northstar-commerce-executive-demo.twbx" download>
-          <strong>Download Northstar Commerce · Commercial Performance 2026</strong>
+          <strong>Download Northstar Commerce · Commercial Decisions</strong>
           <span>Packaged Tableau workbook · 2.0 MB</span>
         </a>
         <p class="case-footnote">All company names, transactions, plans, and results in this case are fictional. Figures illustrate dashboard design and analytical workflow.</p>

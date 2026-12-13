@@ -32,3 +32,13 @@ The `.twbx` includes the workbook and four CSV sources, so it opens without reco
 ## Other dashboard work
 
 The [portfolio site](https://kotovmaximy.github.io/bi-dashboard-portfolio/) also presents a Submission Flow redesign and three Visiology dashboard examples. Those layouts use fictional scenarios and synthetic data.
+
+## Sales mix and scenario analysis
+
+![Tableau sales mix and margin scenario](assets/northstar-mix.jpg)
+
+Open Mix in the packaged workbook. Revenue and Gross profit control the category Pareto and channel donut. The margin parameter changes the lower chart independently. Each percentage point adds 1% of current net revenue to gross profit. Sales, channel mix and planned profit remain fixed.
+
+The web companion ranks 18 category-channel pairs. Tableau compares six categories and shows the three channels separately.
+
+Run `python verify.py` from the repository with Python 3 and SQLite window functions. The script reads the three transactional and planning CSVs directly from the workbook, runs [review.sql](review.sql) in memory, verifies unique keys, return coverage, row counts and July totals, then prints category contributions, channel totals and regional scenarios for 0, 5 and 10 points.
