@@ -28,7 +28,7 @@ function render(){
   const names = [t('Валовая прибыль','Gross profit'),t('План','Plan'),t('Вклад выручки','Revenue effect'),t('Вклад маржи','Margin effect'),t('Отклонение','Profit gap')];
   function line(key,values,footer){
     const gap=values[4], w=49*Math.abs(gap)/max;
-    const bar = '<span class="axis"><i style="width:'+w+'%;left:'+(gap<0?50-w:50)+'%;background:'+(gap<0?'#af4630':'#047668')+'"></i></span>';
+    const bar = '<span class="axis"><i style="width:'+w+'%;left:'+(gap<0?50-w:50)+'%;background:'+(gap<0?'#839bac':'#006e68')+'"></i></span>';
     return '<tr><th scope="row">'+key+'</th>'+values.map((v,i)=>'<td>'+(i<2?money(v):signed(v))+'</td>').join('')+'<td aria-hidden="true">'+(footer?'':bar)+'</td></tr>';
   }
   app.querySelector('.report').innerHTML='<div class="metrics">'+[0,2,3,4].map(i=>'<div>'+names[i]+'<b>'+(i?signed(total[i]):money(total[i]))+'</b></div>').join('')+'</div>'+
@@ -50,7 +50,7 @@ function composition(){
  }
  const rank=[...sums].sort((a,b)=>b[1]-a[1]),sum=rank.reduce((n,r)=>n+r[1],0);
  const pieces=rank.slice(0,5).concat([[t('Прочие','Other')+' (13)',rank.slice(5).reduce((n,r)=>n+r[1],0)]]);
- const colors=['#142b4b','#2354ac','#087869','#be6227','#8270ae','#d5dfea'];
+ const colors=['#006e68','#527286','#7f98a8','#a1b4c0','#becdd6','#e1e7eb'];
  const pct=v=>(100*v/sum).toFixed(1)+'%';
  let n=0;
  mix.querySelector('.ring').style.background='conic-gradient('+pieces.map(([k,v],i)=>colors[i]+' '+pct(n)+' '+pct(n+=v)).join(',')+')';
@@ -61,10 +61,10 @@ function composition(){
  rank.forEach(([k,v],i)=>{
  const x=10+i*24,h=132*v/rank[0][1];
  n+=v;if(!cut&&n>=.8*sum)cut=i+1;
- bars+='<rect x="'+x+'" y="'+(150-h)+'" width="16" height="'+h+'" fill="#3867aa"><title>'+k+' · $'+money(v)+' · '+pct(n)+'</title></rect>';
+ bars+='<rect x="'+x+'" y="'+(150-h)+'" width="16" height="'+h+'" fill="#a7bbc8"><title>'+k+' · $'+money(v)+' · '+pct(n)+'</title></rect>';
  points+=(x+8)+','+(150-132*n/sum)+' ';
  });
- mix.querySelector('svg').innerHTML=bars+'<path d="M6 44.4H442" stroke="#667789" stroke-dasharray="4 4"/><text x="444" y="48" font-size="12">80%</text><polyline fill="none" stroke="#087869" stroke-width="3" points="'+points+'"/>';
+ mix.querySelector('svg').innerHTML=bars+'<path d="M6 44.4H442" stroke="#667789" stroke-dasharray="4 4"/><text x="444" y="48" font-size="12">80%</text><polyline fill="none" stroke="#006e68" stroke-width="3" points="'+points+'"/>';
  mix.querySelector('output').textContent=t('Для достижения 80% нужны '+cut+' из 18 сегментов.',cut+' of 18 segments account for at least 80%.');
 }
 mix.querySelector('select').onchange=composition;
