@@ -4,11 +4,13 @@
 
 Business intelligence dashboards designed to make performance easy to read and investigate. The featured Tableau project below uses a fictional commerce scenario and synthetic data.
 
-## Northstar Commerce · Revenue and Plan Performance
+## Northstar Commerce · Revenue and gross profit vs plan
 
 **Tableau Desktop · Dec 2024–Nov 2026 · 5 regions**
 
 The executive overview answers three questions: How did net revenue perform against plan? Where did the shortfall come from? What happened in July 2026? A linked deep dive connects regional comparisons with category and channel detail and a gross-to-net waterfall.
+
+[Explore July profit drivers online](https://kotovmaximy.github.io/bi-dashboard-portfolio/northstar-commerce.html#profit). The third Tableau dashboard reconciles gross profit variance by region, category and channel. Revenue and margin effects are calculated per segment before aggregation.
 
 ![Northstar Commerce executive overview: four KPIs, monthly actual versus plan, and regional variance](assets/northstar-overview.png)
 

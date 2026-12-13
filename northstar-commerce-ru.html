@@ -7,6 +7,7 @@
   <title>Northstar Commerce · кейс Tableau</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="alternate" hreflang="en" href="northstar-commerce.html">
+  <script defer src="profit.js"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Перейти к содержанию</a>
@@ -31,10 +32,10 @@
       <div class="wrap">
         <p class="case-kicker">Tableau · отчёт для руководства · вымышленные данные</p>
         <h1>Northstar Commerce</h1>
-        <p class="case-lede">Дашборд связывает общую картину выполнения плана по выручке с анализом причин отклонения по регионам и конкретному месяцу.</p>
+        <p class="case-lede">За 24 месяца компания выполнила план по выручке на 98%. По валовой прибыли — на 93,7%. Чтобы понять разницу, разберём июль по регионам, категориям и каналам продаж.</p>
         <div class="case-actions">
           <a class="primary-link" href="downloads/northstar-commerce-executive-demo.twbx" download>Скачать книгу Tableau</a>
-          <a class="secondary-link" href="#overview">Изучить кейс</a>
+          <a class="secondary-link" href="#profit">Разобрать прибыль онлайн</a>
         </div>
       </div>
     </section>
@@ -43,9 +44,7 @@
       <div class="case-intro">
         <div>
           <p class="eyebrow">Задача</p>
-          <h2 id="brief-title">От итогового показателя к причине</h2>
-        </div>
-        <p>Руководителю нужно быстро понять, достигнута ли цель по чистой выручке, когда возникло отставание и какие регионы внесли в него наибольший вклад. Главная страница даёт ответ за несколько секунд; страница за июль 2026 года позволяет проверить результат на уровне региона, категории и канала.</p>
+          <h2 id="brief-title">Где начать проверку?</h2></div><p>В июле Латинская Америка отстала от плана по выручке на 6 749 долларов. По валовой прибыли самый большой разрыв у Северной Америки — 5 552 доллара. Если смотреть только на продажи, можно пропустить проблему с маржой.</p>
       </div>
       <dl class="case-facts">
         <div><dt>Период</dt><dd>Дек. 2024 — ноя. 2026</dd></div>
@@ -60,7 +59,7 @@
         <div class="case-intro">
           <div>
             <p class="eyebrow">01 / Обзор</p>
-            <h2 id="overview-title">Результат за несколько секунд</h2>
+            <h2 id="overview-title">План и факт за 24 месяца</h2>
           </div>
           <p>Четыре KPI дают контекст. На помесячном графике факт и план показаны в одной шкале, которая начинается с нуля. Красная отметка выделяет разницу за июль 2026 года и пересчитывается при выборе региона.</p>
         </div>
@@ -110,6 +109,18 @@
       </div>
     </section>
 
+    <section class="wrap case-section" id="profit" aria-labelledby="profit-title">
+      <p class="eyebrow">03 / Profit drivers · Июль 2026 · USD</p>
+      <h2 id="profit-title">На электронику пришлось 57% недобора валовой прибыли</h2>
+      <p>За июль компания недополучила 19 258 долларов валовой прибыли. Из них 13 741 доллар связан с маржой. Выберите регион и категорию, чтобы сравнить каналы продаж.</p>
+      <div id="driver-app"></div>
+      <p><strong>Что проверить в первую очередь</strong> · North America / Electronics / Marketplace</p>
+      <p>Выручка выше плана на 1 242 доллара. При плановой марже это дало бы 352 доллара дополнительной прибыли. Снижение маржи стоило 1 453 доллара. Перед расширением промо я бы проверил скидки и возвраты по товарам, затем сверил себестоимость.</p>
+      <details><summary>Как сверить расчёт с Tableau</summary>
+      <p>Вклад выручки = (факт выручки − план выручки) × плановая валовая маржа. Вклад маржи = фактическая выручка × (фактическая маржа − плановая маржа). Сначала считаю оба вклада для каждой комбинации региона, категории и канала, затем суммирую. Так сохраняется разница в плановой марже сегментов. Итоги округляю после суммирования.</p>
+      <p>Возвраты относятся к месяцу заказа. Валовая прибыль равна чистой выручке за вычетом себестоимости с учётом возвращённого товара. В книге откройте Profit drivers и выберите регион. На сайте используются те же данные за июль.</p></details>
+    </section>
+
     <section class="case-band" id="workbook" aria-labelledby="workbook-title">
       <div class="wrap case-section">
         <div class="case-intro">
@@ -120,8 +131,8 @@
           <p>Файл <code>.twbx</code> содержит книгу Tableau и четыре источника CSV. Откройте его в Tableau Desktop или Tableau Reader, чтобы воспользоваться фильтрами и переходами. Изображения выше — статичные превью.</p>
         </div>
         <a class="download-card" href="downloads/northstar-commerce-executive-demo.twbx" download>
-          <strong>Скачать Northstar Commerce · Executive Demo</strong>
-          <span>Книга Tableau с данными · 2,7 МБ</span>
+          <strong>Скачать Northstar Commerce · Commercial Performance</strong>
+          <span>Книга Tableau с данными · 2,0 МБ</span>
         </a>
         <p class="case-footnote">Компания, операции, планы и результаты в этом кейсе вымышлены. Показатели иллюстрируют проектирование дашборда и ход аналитического исследования.</p>
       </div>

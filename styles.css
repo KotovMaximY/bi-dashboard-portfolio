@@ -128,3 +128,26 @@ h3 { font-size: 1.25rem; letter-spacing: -.025em; }
   .comparison, .design-notes, .gallery { grid-template-columns: 1fr; }
   .case-facts, .case-notes { grid-template-columns: 1fr; }
 }
+
+.hero-inner {padding-block:clamp(2rem,4vw,3.5rem)}
+#profit {border-top:1px solid var(--border);scroll-margin-top:20px}
+#profit h2 {max-width:29ch;font-size:clamp(1.9rem,3.5vw,2.8rem)}
+#profit p:not(.eyebrow) {max-width:85ch;margin-top:.8rem}
+#profit summary {cursor:pointer;color:var(--accent);margin-top:1.2rem;font-weight:600}
+#driver-app {margin:1.5rem 0;font-size:.93rem;font-variant-numeric:tabular-nums}
+.filterbar {display:flex;align-items:end;flex-wrap:wrap;gap:.8rem;margin-bottom:1rem}
+.filterbar label {color:var(--muted)}
+.filterbar :is(select,button) {display:block;background:white;border:1px solid #afbdd1;border-radius:.32rem;font:inherit;color:var(--ink);padding:0 .8rem;height:2.6rem;cursor:pointer}
+.filterbar button:first-of-type {background:var(--accent);color:white}
+.metrics {display:grid;grid-template-columns:repeat(4,1fr);padding:1rem 1.3rem;gap:1rem;background:var(--navy);color:#d7e4fa;border-radius:.5rem .5rem 0 0}
+.metrics b {display:block;font-size:clamp(1.35rem,2vw,1.9rem);color:white}
+.scrolltable {overflow:auto}
+#profit table {border-collapse:collapse;text-align:right;white-space:nowrap;width:100%}
+#profit :is(td,th) {padding:.65rem .85rem;border-bottom:1px solid var(--border)}
+#profit th:first-child {text-align:left;position:sticky;left:0;background:white;z-index:1}
+#profit th:last-child {text-align:center}
+#profit thead th {font-weight:500;color:var(--muted)}
+#profit tfoot,#profit tfoot th,#profit tbody tr:hover {background:var(--wash);font-weight:650}
+.axis {display:block;position:relative;height:1rem;min-width:110px;background:linear-gradient(to right,transparent 49.6%,#97a6b9 49.6% 50.4%,transparent 50.4%)}
+.axis i {position:absolute;top:2px;height:12px}
+@media(max-width:760px){.metrics{grid-template-columns:repeat(2,1fr)}.filterbar label,.filterbar select{width:100%}#profit :is(td,th){padding:.5rem;font-size:.83rem}}

@@ -7,6 +7,7 @@
   <title>Northstar Commerce · Tableau case study</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="alternate" hreflang="ru" href="northstar-commerce-ru.html">
+  <script defer src="profit.js"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -31,10 +32,10 @@
       <div class="wrap">
         <p class="case-kicker">Tableau · Executive reporting · Synthetic data</p>
         <h1>Northstar Commerce</h1>
-        <p class="case-lede">An executive revenue review that connects performance against plan with a regional investigation of a specific month.</p>
+        <p class="case-lede">Over 24 months, net revenue reached 98% of plan and gross profit reached 93.7%. A closer look at July shows how sales and margin contributed to the shortfall.</p>
         <div class="case-actions">
           <a class="primary-link" href="downloads/northstar-commerce-executive-demo.twbx" download>Download Tableau workbook</a>
-          <a class="secondary-link" href="#overview">Explore the case</a>
+          <a class="secondary-link" href="#profit">Explore profit drivers online</a>
         </div>
       </div>
     </section>
@@ -43,9 +44,7 @@
       <div class="case-intro">
         <div>
           <p class="eyebrow">The brief</p>
-          <h2 id="brief-title">From the headline to the cause</h2>
-        </div>
-        <p>Leaders need to know whether net revenue met plan, how the gap evolved, and which regions contributed to it. The overview makes the answer visible in seconds; the July 2026 page supports a closer look by region, category, and channel.</p>
+          <h2 id="brief-title">Where should the review start?</h2></div><p>Latin America recorded July’s largest revenue shortfall at $6,749. North America had the largest gross profit shortfall at $5,552. A sales ranking alone would have missed the margin issue.</p>
       </div>
       <dl class="case-facts">
         <div><dt>Period</dt><dd>Dec 2024–Nov 2026</dd></div>
@@ -110,6 +109,18 @@
       </div>
     </section>
 
+    <section class="wrap case-section" id="profit" aria-labelledby="profit-title">
+      <p class="eyebrow">03 / Profit drivers · July 2026 · USD</p>
+      <h2 id="profit-title">Electronics accounted for 57% of the gross profit shortfall</h2>
+      <p>July gross profit came in $19,258 below plan. Lower margins accounted for $13,741 of the gap. Select a region and category to compare sales channels.</p>
+      <div id="driver-app"></div>
+      <p><strong>Where to investigate</strong> · North America / Electronics / Marketplace</p>
+      <p>Revenue beat plan by $1,242, worth $352 of gross profit at the planned margin. Margin compression cost $1,453. Before expanding promotions, I would review item-level discounts and returns, then check unit costs.</p>
+      <details><summary>Reconcile the figures with Tableau</summary>
+      <p>Revenue effect = (actual − planned net revenue) × planned gross margin. Margin effect = actual net revenue × (actual − planned gross margin). Each of the 90 region, category and channel combinations uses its own planned margin. Totals are rounded after summation.</p>
+      <p>Returns are assigned to the order month. Gross profit is net revenue less cost of goods sold, adjusted for recovered costs. Open Profit drivers in Tableau and select a region to compare the same July data.</p></details>
+    </section>
+
     <section class="case-band" id="workbook" aria-labelledby="workbook-title">
       <div class="wrap case-section">
         <div class="case-intro">
@@ -120,8 +131,8 @@
           <p>The <code>.twbx</code> file includes the Tableau workbook and four CSV sources. Open it in Tableau Desktop or Tableau Reader to use the filters and navigation. The images above are static previews.</p>
         </div>
         <a class="download-card" href="downloads/northstar-commerce-executive-demo.twbx" download>
-          <strong>Download Northstar Commerce · Executive Demo</strong>
-          <span>Packaged Tableau workbook · 2.7 MB</span>
+          <strong>Download Northstar Commerce · Commercial Performance</strong>
+          <span>Packaged Tableau workbook · 2.0 MB</span>
         </a>
         <p class="case-footnote">All company names, transactions, plans, and results in this case are fictional. Figures illustrate dashboard design and analytical workflow.</p>
       </div>
