@@ -151,3 +151,20 @@ h3 { font-size: 1.25rem; letter-spacing: -.025em; }
 .axis {display:block;position:relative;height:1rem;min-width:110px;background:linear-gradient(to right,transparent 49.6%,#97a6b9 49.6% 50.4%,transparent 50.4%)}
 .axis i {position:absolute;top:2px;height:12px}
 @media(max-width:760px){.metrics{grid-template-columns:repeat(2,1fr)}.filterbar label,.filterbar select{width:100%}#profit :is(td,th){padding:.5rem;font-size:.83rem}}
+
+.case-figure a:has(img[src*="northstar-"]),.case-preview-image{display:block;overflow:hidden;aspect-ratio:1.755}
+:is(.case-figure,.case-preview-image) img[src*="northstar-"]{width:100%;height:auto;transform:scale(1.32);transform-origin:50% 43%}
+#scenario,#mix{background:#eff4fa;padding:clamp(16px,3vw,32px);border-radius:10px;margin-block:24px}
+#scenario input{display:block;width:100%;margin:20px 0;accent-color:#087869}
+#scenario strong{font-size:2rem;display:block}
+#mix select{padding:8px;margin:14px 0;font:inherit}
+.mixcols{display:grid;grid-template-columns:1fr 1.15fr;gap:2rem;align-items:center}
+.ring,.ring b{display:grid;place-content:center;border-radius:50%;width:158px;aspect-ratio:1;margin:auto}
+.ring b{width:105px;background:#eff4fa;font-size:1.25rem}
+#mix ol{list-style:none;padding:0;font-size:.9rem}
+#mix li{display:flex;align-items:center;gap:8px;margin:4px 0}
+#mix li b{margin-left:auto}
+#mix i{width:10px;height:10px;flex:none}
+#mix svg{width:100%}
+#mix output{font-weight:bold}
+@media(max-width:760px){.mixcols{grid-template-columns:1fr}}

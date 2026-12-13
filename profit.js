@@ -40,3 +40,42 @@ region.onchange=category.onchange=render;
 reset.onclick=()=>{region.value=category.value='';render()};
 example.onclick=()=>{region.value='North America';category.value='Electronics';render()};
 render();
+
+const mix=document.querySelector('#mix');
+function composition(){
+ const metric=+mix.querySelector('select').value, sums=new Map();
+ for(const row of data){
+ const k=row[1]+' · '+row[2];
+ sums.set(k,(sums.get(k)||0)+row[metric]);
+ }
+ const rank=[...sums].sort((a,b)=>b[1]-a[1]),sum=rank.reduce((n,r)=>n+r[1],0);
+ const pieces=rank.slice(0,5).concat([[t('Прочие','Other')+' (13)',rank.slice(5).reduce((n,r)=>n+r[1],0)]]);
+ const colors=['#142b4b','#2354ac','#087869','#be6227','#8270ae','#d5dfea'];
+ const pct=v=>(100*v/sum).toFixed(1)+'%';
+ let n=0;
+ mix.querySelector('.ring').style.background='conic-gradient('+pieces.map(([k,v],i)=>colors[i]+' '+pct(n)+' '+pct(n+=v)).join(',')+')';
+ mix.querySelector('.ring b').textContent=pct(sum-pieces[5][1]);
+ mix.querySelector('ol').innerHTML=pieces.map(([k,v],i)=>'<li><i style="background:'+colors[i]+'"></i>'+k+'<b>'+pct(v)+'</b></li>').join('');
+ n=0;
+ let points='',bars='',cut=0;
+ rank.forEach(([k,v],i)=>{
+ const x=10+i*24,h=132*v/rank[0][1];
+ n+=v;if(!cut&&n>=.8*sum)cut=i+1;
+ bars+='<rect x="'+x+'" y="'+(150-h)+'" width="16" height="'+h+'" fill="#3867aa"><title>'+k+' · $'+money(v)+' · '+pct(n)+'</title></rect>';
+ points+=(x+8)+','+(150-132*n/sum)+' ';
+ });
+ mix.querySelector('svg').innerHTML=bars+'<path d="M6 44.4H442" stroke="#667789" stroke-dasharray="4 4"/><text x="444" y="48" font-size="12">80%</text><polyline fill="none" stroke="#087869" stroke-width="3" points="'+points+'"/>';
+ mix.querySelector('output').textContent=t('Для достижения 80% нужны '+cut+' из 18 сегментов.',cut+' of 18 segments account for at least 80%.');
+}
+mix.querySelector('select').onchange=composition;
+composition();
+const scenario=document.querySelector('#scenario');
+const exampleRow=data.find(d=>d[0]==='North America'&&d[1]==='Electronics'&&d[2]==='Marketplace');
+const slider=scenario.querySelector('input');
+slider.oninput=()=>{
+ const [,,,sales,,profit,target]=exampleRow;
+ const rate=profit/sales+Number(slider.value)/100;
+ scenario.querySelector('output').textContent='+'+slider.value+t(' п.п.',' pp')+' · '+t('Маржа ','Margin ')+(rate*100).toFixed(2)+'%';
+ scenario.querySelector('strong').textContent='$'+money(Math.max(0,target/rate-sales));
+};
+slider.oninput();

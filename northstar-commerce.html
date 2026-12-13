@@ -18,7 +18,7 @@
         <a href="index.html">All projects</a>
         <a href="#overview">Overview</a>
         <a href="#deep-dive">Deep dive</a>
-        <a href="#workbook">Workbook</a>
+        <a href="#profit">Profit</a> <a href="#workbook">Workbook</a>
       </nav>
       <div class="lang-switch" aria-label="Language">
         <a href="northstar-commerce.html" lang="en" aria-current="page">EN</a>
@@ -64,8 +64,8 @@
           <p>Four KPI cards establish the context. The monthly chart keeps its revenue axis at zero and places actual and plan on the same scale. A red mark shows the July 2026 gap; it recalculates when the region filter changes.</p>
         </div>
         <figure class="case-figure">
-          <a href="assets/northstar-overview.png" target="_blank" rel="noopener" aria-label="Open full-resolution Northstar executive overview">
-            <img src="assets/northstar-overview.png" width="1588" height="851" alt="Executive overview showing plan attainment 98.0%, net revenue $5.57 million, variance minus $113.02 thousand, gross margin 35.5%, monthly actual versus plan, and cumulative regional variance.">
+          <a href="assets/northstar-overview.jpg" target="_blank" rel="noopener" aria-label="Open full-resolution Northstar executive overview">
+            <img src="assets/northstar-overview.jpg" width="1588" height="851" alt="Executive overview showing plan attainment 98.0%, net revenue $5.57 million, variance minus $113.02 thousand, gross margin 35.5%, monthly actual versus plan, and cumulative regional variance.">
           </a>
           <figcaption>Executive Overview · open the image to inspect labels at full size</figcaption>
         </figure>
@@ -74,14 +74,7 @@
           <div><dt>Keep comparisons honest</dt><dd>The monthly revenue axis begins at zero, so the distance between the two lines does not exaggerate modest differences.</dd></div>
           <div><dt>Focus the investigation</dt><dd>The July marker measures the actual-to-plan gap from the data, while the regional bars show each region’s cumulative contribution.</dd></div>
         </dl>
-        <div class="chart-guide">
-          <h3>How to read the overview</h3>
-          <dl>
-            <div><dt>KPI cards and sparklines</dt><dd>Attainment and variance answer whether the plan was met; net revenue gives scale; gross margin adds a profitability signal. The small trends show whether each headline is stable or changing.</dd></div>
-            <div><dt>Monthly actual vs. plan</dt><dd>Two lines show when performance diverged, not just the final total. The red July marker measures that month’s shortfall. It helps decide which month deserves investigation.</dd></div>
-            <div><dt>Cumulative variance by region</dt><dd>Bars aggregate the full 24-month difference between actual and plan by region. They identify where the total shortfall accumulated; this is a different period from the July detail below.</dd></div>
-          </dl>
-        </div>
+
       </div>
     </section>
 
@@ -94,29 +87,32 @@
         <p>The second dashboard pairs actual revenue bars with plan ticks and variance labels. Selecting a region narrows the detail table; the gross-to-net waterfall reconciles gross sales, discounts, returns, and net revenue.</p>
       </div>
       <figure class="case-figure">
-        <a href="assets/northstar-july-deep-dive.png" target="_blank" rel="noopener" aria-label="Open full-resolution July 2026 deep dive">
-          <img src="assets/northstar-july-deep-dive.png" width="1600" height="900" loading="lazy" alt="July 2026 detail dashboard with actual revenue bars and plan ticks for five regions, a category and channel detail table, and a gross-to-net waterfall ending at $242,420.">
+        <a href="assets/northstar-july-deep-dive.jpg" target="_blank" rel="noopener" aria-label="Open full-resolution July 2026 deep dive">
+          <img src="assets/northstar-july-deep-dive.jpg" width="1600" height="900" loading="lazy" alt="July 2026 detail dashboard with actual revenue bars and plan ticks for five regions, a category and channel detail table, and a gross-to-net waterfall ending at $242,420.">
         </a>
         <figcaption>July 2026 Deep Dive · click a region in Tableau to filter the detail table</figcaption>
       </figure>
-      <div class="chart-guide">
-        <h3>How to read the July deep dive</h3>
-        <dl>
-          <div><dt>Actual vs. plan by region</dt><dd>Each blue bar is actual net revenue, the gray tick is the plan, and the label is the variance. It separates revenue size from plan attainment and shows which region drove the July gap.</dd></div>
-          <div><dt>Revenue detail table</dt><dd>Month, region, category, and channel rows let an analyst trace a regional result to specific segments and verify the numbers behind the chart.</dd></div>
-          <div><dt>Gross-to-net waterfall</dt><dd>It reconciles gross revenue with discounts and returns to reach net revenue. This explains where value was deducted; it is not a profit calculation.</dd></div>
-        </dl>
-      </div>
+
     </section>
 
     <section class="wrap case-section" id="profit" aria-labelledby="profit-title">
       <p class="eyebrow">03 / Profit drivers · July 2026 · USD</p>
       <h2 id="profit-title">Electronics accounted for 57% of the gross profit shortfall</h2>
       <p>July gross profit came in $19,258 below plan. Lower margins accounted for $13,741 of the gap. Select a region and category to compare sales channels.</p>
-      <div id="driver-app"></div>
+      <figure class="case-figure"><a href="assets/northstar-profit.jpg" target="_blank" rel="noopener"><img src="assets/northstar-profit.jpg" width="1536" height="864" loading="lazy" alt="Profit gaps by market and category with sales needed by channel"></a><figcaption>Profit drivers · The last column estimates extra sales at current margin.</figcaption></figure><div id="driver-app"></div>
       <p><strong>Where to investigate</strong> · North America / Electronics / Marketplace</p>
       <p>Revenue beat plan by $1,242, worth $352 of gross profit at the planned margin. Margin compression cost $1,453. Before expanding promotions, I would review item-level discounts and returns, then check unit costs.</p>
-      <details><summary>Reconcile the figures with Tableau</summary>
+      <div id="scenario"><h3>How much more would the marketplace need to sell?</h3>
+    <p>North America · Electronics · Marketplace · July 2026</p>
+    <label>Margin lift <input type="range" min="0" max="15" value="0" step="0.5"></label>
+    <output></output><strong aria-live="polite"></strong>additional revenue to reach planned gross profit
+    <p>The revised margin applies to all sales in this segment. Divide planned profit by this margin and subtract current sales. At zero lift the result matches Extra sales needed in Tableau.</p></div>
+    <div id="mix"><h3>How concentrated are sales?</h3>
+    <p>Separate July analysis across all regions. Each segment pairs a category with a channel.</p>
+    <label>Metric <select><option value="3">Net revenue</option><option value="5">Gross profit</option></select></label>
+    <div class="mixcols"><div><div class="ring"><b></b></div><h4>Top 5</h4><ol></ol></div>
+    <div><h3>Pareto analysis</h3><svg viewBox="0 0 480 160" role="img" aria-label="18 segments in descending order and cumulative share"></svg><output></output>
+    <p>Bars show segment size relative to the largest. The green line tracks cumulative share from 0 to 100%. Hover over a bar for its value.</p></div></div></div><details><summary>Reconcile the figures with Tableau</summary>
       <p>Revenue effect = (actual − planned net revenue) × planned gross margin. Margin effect = actual net revenue × (actual − planned gross margin). Each of the 90 region, category and channel combinations uses its own planned margin. Totals are rounded after summation.</p>
       <p>Returns are assigned to the order month. Gross profit is net revenue less cost of goods sold, adjusted for recovered costs. Open Profit drivers in Tableau and select a region to compare the same July data.</p></details>
     </section>
@@ -131,7 +127,7 @@
           <p>The <code>.twbx</code> file includes the Tableau workbook and four CSV sources. Open it in Tableau Desktop or Tableau Reader to use the filters and navigation. The images above are static previews.</p>
         </div>
         <a class="download-card" href="downloads/northstar-commerce-executive-demo.twbx" download>
-          <strong>Download Northstar Commerce · Commercial Performance</strong>
+          <strong>Download Northstar Commerce · Commercial Performance 2026</strong>
           <span>Packaged Tableau workbook · 2.0 MB</span>
         </a>
         <p class="case-footnote">All company names, transactions, plans, and results in this case are fictional. Figures illustrate dashboard design and analytical workflow.</p>
