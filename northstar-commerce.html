@@ -1,153 +1,35 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Northstar Commerce: a Tableau executive revenue dashboard case study with a packaged workbook and synthetic data.">
-  <title>Northstar Commerce · Tableau case study</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="alternate" hreflang="ru" href="northstar-commerce-ru.html">
-  <script defer src="profit.js?v=56862bd"></script>
-</head>
-<body id="top">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap header-row">
-      <a class="site-title" href="index.html">BI Dashboard Portfolio</a>
-      <nav aria-label="Portfolio">
-        <a href="index.html">All projects</a>
-        <a href="#overview">Overview</a>
-        <a href="#deep-dive">Deep dive</a>
-        <a href="#profit">Profit</a> <a href="#tableau-mix">Mix</a> <a href="#workbook">Workbook</a>
-      </nav>
-      <div class="lang-switch" aria-label="Language">
-        <a href="northstar-commerce.html" lang="en" aria-current="page">EN</a>
-        <a href="northstar-commerce-ru.html" lang="ru">RU</a>
-      </div>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="case-hero">
-      <div class="wrap">
-        <p class="case-kicker">Tableau · Executive reporting · Synthetic data</p>
-        <h1>Northstar Commerce</h1>
-        <p class="case-lede">Over 24 months, net revenue reached 98% of plan and gross profit reached 93.7%. A closer look at July shows how sales and margin contributed to the shortfall.</p>
-        <div class="case-actions">
-          <a class="primary-link" href="downloads/northstar-commerce-executive-demo.twbx?v=56862bd" download>Download Tableau workbook</a>
-          <a class="secondary-link" href="#tableau-mix">See the scenario</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="wrap case-section" aria-labelledby="brief-title">
-      <div class="case-intro">
-        <div>
-          <p class="eyebrow">The brief</p>
-          <h2 id="brief-title">Where should the review start?</h2></div><p>Latin America recorded July’s largest revenue shortfall at $6,749. North America had the largest gross profit shortfall at $5,552. A sales ranking alone would have missed the margin issue.</p>
-      </div>
-      <dl class="case-facts">
-        <div><dt>Period</dt><dd>Dec 2024–Nov 2026</dd></div>
-        <div><dt>Scope</dt><dd>5 regions · 24 months</dd></div>
-        <div><dt>Tool</dt><dd>Tableau Desktop</dd></div>
-        <div><dt>Data</dt><dd>Fictional commerce scenario</dd></div>
-      </dl>
-    </section>
-
-    <section class="case-band" id="overview" aria-labelledby="overview-title">
-      <div class="wrap case-section">
-        <div class="case-intro">
-          <div>
-            <p class="eyebrow">01 / Overview</p>
-            <h2 id="overview-title">Performance at a glance</h2>
-          </div>
-          <p>Four KPI cards establish the context. The monthly chart keeps its revenue axis at zero and places actual and plan on the same scale. A rust-colored mark shows the July 2026 gap; it recalculates when the region filter changes.</p>
-        </div>
-        <figure class="case-figure">
-          <a href="assets/northstar-overview.jpg?v=56862bd" target="_blank" rel="noopener" aria-label="Open full-resolution Northstar executive overview">
-            <img src="assets/northstar-overview.jpg?v=56862bd" width="1588" height="851" alt="Executive overview showing plan attainment 98.0%, net revenue $5.57 million, variance minus $113.02 thousand, gross margin 35.5%, monthly actual versus plan, and cumulative regional variance.">
-          </a>
-          <figcaption>Executive Overview · open the image to inspect labels at full size</figcaption>
-        </figure>
-        <dl class="case-notes">
-          <div><dt>Read the result</dt><dd>$5.57M net revenue against a $5.68M plan: 98.0% attainment and a $113.02K shortfall over the period.</dd></div>
-          <div><dt>Keep comparisons honest</dt><dd>The monthly revenue axis begins at zero, so the distance between the two lines does not exaggerate modest differences.</dd></div>
-          <div><dt>Focus the investigation</dt><dd>The July marker measures the actual-to-plan gap from the data, while the regional bars show each region’s cumulative contribution.</dd></div>
-        </dl>
-
-      </div>
-    </section>
-
-    <section class="wrap case-section" id="deep-dive" aria-labelledby="deep-title">
-      <div class="case-intro">
-        <div>
-          <p class="eyebrow">02 / Deep dive</p>
-          <h2 id="deep-title">Investigate July 2026</h2>
-        </div>
-        <p>The second dashboard pairs actual revenue bars with plan ticks and variance labels. Selecting a region narrows the detail table; the gross-to-net waterfall reconciles gross sales, discounts, returns, and net revenue.</p>
-      </div>
-      <figure class="case-figure">
-        <a href="assets/northstar-july-deep-dive.jpg?v=56862bd" target="_blank" rel="noopener" aria-label="Open full-resolution July 2026 deep dive">
-          <img src="assets/northstar-july-deep-dive.jpg?v=56862bd" width="1600" height="900" loading="lazy" alt="July 2026 detail dashboard with actual revenue bars and plan ticks for five regions, a category and channel detail table, and a gross-to-net waterfall ending at $242,420.">
-        </a>
-        <figcaption>July 2026 Deep Dive · click a region in Tableau to filter the detail table</figcaption>
-      </figure>
-
-    </section>
-
-    <section class="wrap case-section" id="profit" aria-labelledby="profit-title">
-      <p class="eyebrow">03 / Profit drivers · July 2026 · USD</p>
-      <h2 id="profit-title">Electronics accounted for 57% of the gross profit shortfall</h2>
-      <p>July gross profit came in $19,258 below plan. Lower margins accounted for $13,741 of the gap. Select a region and category to compare sales channels.</p>
-      <figure class="case-figure"><a href="assets/northstar-profit.jpg?v=56862bd" target="_blank" rel="noopener"><img src="assets/northstar-profit.jpg?v=56862bd" width="1536" height="864" loading="lazy" alt="Profit gaps by market and category with sales needed by channel"></a><figcaption>Profit drivers · The last column estimates extra sales at current margin.</figcaption></figure><div id="driver-app"></div>
-      <p><strong>Where to investigate</strong> · North America / Electronics / Marketplace</p>
-      <p>Revenue beat plan by $1,242, worth $352 of gross profit at the planned margin. Margin compression cost $1,453. Before expanding promotions, I would review item-level discounts and returns, then check unit costs.</p>
-      <div id="scenario"><h3>How much more would the marketplace need to sell?</h3>
-    <p>North America · Electronics · Marketplace · July 2026</p>
-    <label>Margin lift <input type="range" min="0" max="15" value="0" step="0.5"></label>
-    <output></output><strong aria-live="polite"></strong>additional revenue to reach planned gross profit
-    <p>The revised margin applies to all sales in this segment. Divide planned profit by this margin and subtract current sales. At zero lift the result matches Extra sales needed in Tableau.</p></div>
-    <div id="mix"><h3>How concentrated are sales?</h3>
-    <p>Separate July analysis across all regions. Each segment pairs a category with a channel.</p>
-    <label>Metric <select><option value="3">Net revenue</option><option value="5">Gross profit</option></select></label>
-    <div class="mixcols"><div><div class="ring"><b></b></div><h4>Top 5</h4><ol></ol></div>
-    <div><h3>Pareto analysis</h3><svg viewBox="0 0 480 160" role="img" aria-label="18 segments in descending order and cumulative share"></svg><output></output>
-    <p>Bars show segment size relative to the largest. The green line tracks cumulative share from 0 to 100%. Hover over a bar for its value.</p></div></div></div><details><summary>Reconcile the figures with Tableau</summary>
-      <p>Revenue effect = (actual − planned net revenue) × planned gross margin. Margin effect = actual net revenue × (actual − planned gross margin). Each of the 90 region, category and channel combinations uses its own planned margin. Totals are rounded after summation.</p>
-      <p>Returns are assigned to the order month. Gross profit is net revenue less cost of goods sold, adjusted for recovered costs. Open Profit drivers in Tableau and select a region to compare the same July data.</p></details>
-    </section>
-
-    <section id="tableau-mix" class="wrap case-section">
-      <p class="eyebrow">04 / Sales mix · Tableau</p>
-      <h2>What if gross margin rises by five points?</h2>
-      <p>Electronics generated 34.9% of July revenue but only 19.3% of gross profit. Apparel led on profit. Switch Revenue to Gross profit on the Mix tab to re-rank the Pareto chart and compare the three sales channels. Marketplace, highlighted in teal, accounts for 28.3% of revenue and 19.5% of gross profit.</p>
-      <figure class="case-figure"><a href="assets/northstar-mix.jpg?v=56862bd" target="_blank" rel="noopener"><img src="assets/northstar-mix.jpg?v=56862bd" width="1536" height="864" alt="Pareto, channel profit mix and regional margin simulation"></a><figcaption>Gross profit · +5 pp · July 2026</figcaption></figure>
-      <p>The lower chart holds revenue constant. A five-point margin lift across all regions reduces the gross profit shortfall from $19,258 to $7,137. Latin America would still have the largest shortfall.</p>
-      <div class="case-actions"><a class="primary-link" href="downloads/northstar-commerce-executive-demo.twbx?v=56862bd" download>Download workbook</a></div>
-      <h3>Metric reconciliation</h3>
-      <p>Returns are aggregated by sales line before joining. The 80,000 sales lines are grouped by month, region, category and channel to match each plan row once. The SQL check covers 2,160 combinations over 24 months.</p>
-      <p><a href="https://github.com/KotovMaximY/bi-dashboard-portfolio/blob/main/review.sql">SQL data mart</a> · <a href="https://github.com/KotovMaximY/bi-dashboard-portfolio/blob/main/verify.py">Checks and Pareto calculation</a></p>
-    </section>
-    <section class="case-band" id="workbook" aria-labelledby="workbook-title">
-      <div class="wrap case-section">
-        <div class="case-intro">
-          <div>
-            <p class="eyebrow">Open the work</p>
-            <h2 id="workbook-title">Explore the packaged workbook</h2>
-          </div>
-          <p>The <code>.twbx</code> file includes the Tableau workbook and four CSV sources. Open it in Tableau Desktop or Tableau Reader to use the filters and navigation. The images above are static previews.</p>
-        </div>
-        <a class="download-card" href="downloads/northstar-commerce-executive-demo.twbx?v=56862bd" download>
-          <strong>Download Northstar Commerce · Channel Performance</strong>
-          <span>Packaged Tableau workbook · 2.0 MB</span>
-        </a>
-        <p class="case-footnote">All company names, transactions, plans, and results in this case are fictional. Figures illustrate dashboard design and analytical workflow.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap"><a href="index.html">← Back to all projects</a></div>
-  </footer>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maxim Kotov · Tableau & Visiology</title><link rel="stylesheet" href="styles.css?v=gallery14"></head>
+<body><header><h1>Maxim Kotov <small>BI</small></h1><nav><a href="#northstar">Tableau</a><a href="#dashboards">Visiology</a><a href="index-ru.html">RU</a></nav></header>
+<main><section id="northstar">
+<div class="headline"><h2>Northstar Commerce <small>Tableau</small></h2><a class="download" id="workbook" href="downloads/northstar-commerce-executive-demo.twbx" download>↓ Download Tableau workbook · TWBX</a></div>
+<figure id="overview"><figcaption><span>Executive overview</span><a href="assets/tableau-overview.png" target="_blank" rel="noopener">Original ↗</a></figcaption>
+ <a class="shot" href="assets/tableau-overview.png" aria-label="Enlarge · Executive overview"><img src="assets/tableau-overview.png" width="1440" height="820" alt="Executive overview" ></a></figure>
+<figure id="deep-dive"><figcaption><span>July revenue</span><a href="assets/tableau-revenue.png" target="_blank" rel="noopener">Original ↗</a></figcaption>
+ <a class="shot" href="assets/tableau-revenue.png" aria-label="Enlarge · July revenue"><img src="assets/tableau-revenue.png" width="1440" height="820" alt="July revenue" loading="lazy"></a></figure>
+<figure id="profit"><figcaption><span>Profit drivers</span><a href="assets/tableau-profit.png" target="_blank" rel="noopener">Original ↗</a></figcaption>
+ <a class="shot" href="assets/tableau-profit.png" aria-label="Enlarge · Profit drivers"><img src="assets/tableau-profit.png" width="1440" height="820" alt="Profit drivers" loading="lazy"></a></figure>
+<figure id="tableau-mix"><figcaption><span>Sales mix and margin scenario</span><a href="assets/tableau-mix.png" target="_blank" rel="noopener">Original ↗</a></figcaption>
+ <a class="shot" href="assets/tableau-mix.png" aria-label="Enlarge · Sales mix and margin scenario"><img src="assets/tableau-mix.png" width="1440" height="820" alt="Sales mix and margin scenario" loading="lazy"></a></figure></section>
+<section id="dashboards"><h2>Visiology</h2><div class="gallery"><figure id="redesign"><figcaption><span>Request flow · Before</span><a href="assets/case-04-before.png" target="_blank" rel="noopener">Original ↗</a></figcaption>
+ <a class="shot" href="assets/case-04-before.png" aria-label="Enlarge · Request flow · Before"><img src="assets/case-04-before.png" width="2800" height="1600" alt="Request flow · Before" loading="lazy"></a></figure>
+<figure id="after"><figcaption><span>Request flow · After</span><a href="assets/case-04-after.png" target="_blank" rel="noopener">Original ↗</a></figcaption>
+ <a class="shot" href="assets/case-04-after.png" aria-label="Enlarge · Request flow · After"><img src="assets/case-04-after.png" width="2800" height="3900" alt="Request flow · After" loading="lazy"></a></figure>
+<figure id="portfolio"><figcaption><span>Portfolio monitoring</span><a href="assets/case-01.png" target="_blank" rel="noopener">Original ↗</a></figcaption>
+ <a class="shot" href="assets/case-01.png" aria-label="Enlarge · Portfolio monitoring"><img src="assets/case-01.png" width="2300" height="5000" alt="Portfolio monitoring" loading="lazy"></a></figure>
+<figure id="review"><figcaption><span>Request review</span><a href="assets/case-03.png" target="_blank" rel="noopener">Original ↗</a></figcaption>
+ <a class="shot" href="assets/case-03.png" aria-label="Enlarge · Request review"><img src="assets/case-03.png" width="1400" height="2180" alt="Request review" loading="lazy"></a></figure>
+<figure id="calls"><figcaption><span>Requests and callbacks</span><a href="assets/case-02.png" target="_blank" rel="noopener">Original ↗</a></figcaption>
+ <a class="shot" href="assets/case-02.png" aria-label="Enlarge · Requests and callbacks"><img src="assets/case-02.png" width="1920" height="2150" alt="Requests and callbacks" loading="lazy"></a></figure></div></section></main>
+<footer>All dashboards use sample data.</footer>
+<dialog><div class="tools"><a target="_blank" rel="noopener">Original ↗</a><button id="zoom" data-fit="Fit">100%</button><button>Close ×</button></div><div class="viewport"><img alt=""></div></dialog>
+<script>
+const box=document.querySelector('dialog'),pic=box.querySelector('img');
+for(const a of document.querySelectorAll('.shot'))a.onclick=e=>{
+ if(e.ctrlKey||e.metaKey||e.shiftKey||!box.showModal)return;
+ e.preventDefault();pic.src=box.querySelector('a').href=a.href;pic.alt=a.firstChild.alt;box.showModal()
+};
+const zoom=box.querySelector('#zoom'),view=pic.parentElement; zoom.onclick=()=>{zoom.textContent=view.classList.toggle('actual')?zoom.dataset.fit:'100%'}; pic.onclick=()=>zoom.click();box.onclose=()=>{view.classList.remove('actual');zoom.textContent='100%'};box.onclick=e=>{if(e.target===box||(e.target.tagName==='BUTTON'&&e.target!==zoom))box.close()};
+if(location.hash==='#mix')location.replace('#tableau-mix');
+</script></body></html>

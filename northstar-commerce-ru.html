@@ -1,153 +1,35 @@
 <!doctype html>
-<html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Кейс Northstar Commerce: BI-дашборды Tableau для анализа выручки, выполнения плана и отклонений по регионам.">
-  <title>Northstar Commerce · кейс Tableau</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="alternate" hreflang="en" href="northstar-commerce.html">
-  <script defer src="profit.js?v=56862bd"></script>
-</head>
-<body id="top">
-  <a class="skip-link" href="#main">Перейти к содержанию</a>
-  <header class="site-header">
-    <div class="wrap header-row">
-      <a class="site-title" href="index-ru.html">Портфолио BI-дашбордов</a>
-      <nav aria-label="Навигация по кейсу">
-        <a href="index-ru.html">Все проекты</a>
-        <a href="#overview">Обзор</a>
-        <a href="#deep-dive">Детальный анализ</a>
-        <a href="#profit">Прибыль</a> <a href="#tableau-mix">Mix</a> <a href="#workbook">Файл Tableau</a>
-      </nav>
-      <div class="lang-switch" aria-label="Язык">
-        <a href="northstar-commerce.html" lang="en">EN</a>
-        <a href="northstar-commerce-ru.html" lang="ru" aria-current="page">RU</a>
-      </div>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="case-hero">
-      <div class="wrap">
-        <p class="case-kicker">Tableau · отчёт для руководства · вымышленные данные</p>
-        <h1>Northstar Commerce</h1>
-        <p class="case-lede">За 24 месяца компания выполнила план по выручке на 98%. По валовой прибыли — на 93,7%. Чтобы понять разницу, разберём июль по регионам, категориям и каналам продаж.</p>
-        <div class="case-actions">
-          <a class="primary-link" href="downloads/northstar-commerce-executive-demo.twbx?v=56862bd" download>Скачать книгу Tableau</a>
-          <a class="secondary-link" href="#tableau-mix">Посмотреть сценарий</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="wrap case-section" aria-labelledby="brief-title">
-      <div class="case-intro">
-        <div>
-          <p class="eyebrow">Задача</p>
-          <h2 id="brief-title">Где начать проверку?</h2></div><p>В июле Латинская Америка отстала от плана по выручке на 6 749 долларов. По валовой прибыли самый большой разрыв у Северной Америки — 5 552 доллара. Если смотреть только на продажи, можно пропустить проблему с маржой.</p>
-      </div>
-      <dl class="case-facts">
-        <div><dt>Период</dt><dd>Дек. 2024 — ноя. 2026</dd></div>
-        <div><dt>Охват</dt><dd>5 регионов · 24 месяца</dd></div>
-        <div><dt>Инструмент</dt><dd>Tableau Desktop</dd></div>
-        <div><dt>Данные</dt><dd>Вымышленная торговая компания</dd></div>
-      </dl>
-    </section>
-
-    <section class="case-band" id="overview" aria-labelledby="overview-title">
-      <div class="wrap case-section">
-        <div class="case-intro">
-          <div>
-            <p class="eyebrow">01 / Обзор</p>
-            <h2 id="overview-title">План и факт за 24 месяца</h2>
-          </div>
-          <p>Четыре KPI дают контекст. На помесячном графике факт и план показаны в одной шкале, которая начинается с нуля. Терракотовая отметка выделяет разницу за июль 2026 года и пересчитывается при выборе региона.</p>
-        </div>
-        <figure class="case-figure">
-          <a href="assets/northstar-overview.jpg?v=56862bd" target="_blank" rel="noopener" aria-label="Открыть обзорный дашборд Northstar Commerce в полном размере">
-            <img src="assets/northstar-overview.jpg?v=56862bd" width="1588" height="851" alt="Обзорный дашборд: выполнение плана 98,0%, чистая выручка 5,57 млн долларов, отклонение минус 113,02 тыс. долларов, валовая маржа 35,5%, помесячная динамика и отклонение по регионам.">
-          </a>
-          <figcaption>Executive Overview · откройте изображение, чтобы рассмотреть подписи</figcaption>
-        </figure>
-        <dl class="case-notes">
-          <div><dt>Итог</dt><dd>Чистая выручка — $5,57 млн при плане $5,68 млн: выполнение 98,0%, отставание за весь период — $113,02 тыс.</dd></div>
-          <div><dt>Честное сравнение</dt><dd>Шкала помесячной выручки начинается с нуля, поэтому небольшой разрыв между линиями визуально не преувеличен.</dd></div>
-          <div><dt>Точка для анализа</dt><dd>Отметка июля измеряет разницу между фактом и планом за месяц, а столбцы регионов — их накопленный вклад за весь период.</dd></div>
-        </dl>
-
-      </div>
-    </section>
-
-    <section class="wrap case-section" id="deep-dive" aria-labelledby="deep-title">
-      <div class="case-intro">
-        <div>
-          <p class="eyebrow">02 / Детальный анализ</p>
-          <h2 id="deep-title">Разбор июля 2026 года</h2>
-        </div>
-        <p>Второй дашборд сравнивает фактическую выручку каждого региона с отметкой плана и подписывает отклонение. Выбор региона сужает таблицу деталей. Водопад показывает переход от валовой выручки к чистой через скидки и возвраты.</p>
-      </div>
-      <figure class="case-figure">
-        <a href="assets/northstar-july-deep-dive.jpg?v=56862bd" target="_blank" rel="noopener" aria-label="Открыть детальный дашборд за июль 2026 года в полном размере">
-          <img src="assets/northstar-july-deep-dive.jpg?v=56862bd" width="1600" height="900" loading="lazy" alt="Детальный дашборд за июль 2026 года: факт и план по пяти регионам, таблица по категориям и каналам, водопад выручки с итогом $242 420.">
-        </a>
-        <figcaption>July 2026 Deep Dive · в Tableau нажатие на регион фильтрует таблицу</figcaption>
-      </figure>
-
-    </section>
-
-    <section class="wrap case-section" id="profit" aria-labelledby="profit-title">
-      <p class="eyebrow">03 / Profit drivers · Июль 2026 · USD</p>
-      <h2 id="profit-title">На электронику пришлось 57% недобора валовой прибыли</h2>
-      <p>За июль компания недополучила 19 258 долларов валовой прибыли. Из них 13 741 доллар связан с маржой. Выберите регион и категорию, чтобы сравнить каналы продаж.</p>
-      <figure class="case-figure"><a href="assets/northstar-profit.jpg?v=56862bd" target="_blank" rel="noopener"><img src="assets/northstar-profit.jpg?v=56862bd" width="1536" height="864" loading="lazy" alt="Отклонения прибыли по регионам и категориям, расчёт дополнительных продаж"></a><figcaption>Profit drivers · Последний столбец показывает, сколько выручки нужно дополнительно при текущей марже.</figcaption></figure><div id="driver-app"></div>
-      <p><strong>Что проверить в первую очередь</strong> · North America / Electronics / Marketplace</p>
-      <p>Выручка выше плана на 1 242 доллара. При плановой марже это дало бы 352 доллара дополнительной прибыли. Снижение маржи стоило 1 453 доллара. Перед расширением промо я бы проверил скидки и возвраты по товарам, затем сверил себестоимость.</p>
-      <div id="scenario"><h3>Сколько ещё нужно продать на маркетплейсе?</h3>
-    <p>North America · Electronics · Marketplace · Июль 2026</p>
-    <label>Увеличение маржи <input type="range" min="0" max="15" value="0" step="0.5"></label>
-    <output></output><strong aria-live="polite"></strong>дополнительной выручки до плана по валовой прибыли
-    <p>Сценарий применяет новую маржу ко всей выручке сегмента. Делим план прибыли на эту маржу и вычитаем текущую выручку. При нулевом изменении результат совпадает с Extra sales needed в Tableau.</p></div>
-    <div id="mix"><h3>Насколько продажи зависят от ведущих сегментов?</h3>
-    <p>Отдельный анализ за июль по всем регионам. Сегмент — сочетание категории и канала.</p>
-    <label>Показатель <select><option value="3">Чистая выручка</option><option value="5">Валовая прибыль</option></select></label>
-    <div class="mixcols"><div><div class="ring"><b></b></div><h4>Top 5</h4><ol></ol></div>
-    <div><h3>Диаграмма Парето</h3><svg viewBox="0 0 480 160" role="img" aria-label="18 сегментов по убыванию и накопленная доля"></svg><output></output>
-    <p>Высота столбцов относительно лидера показывает размер сегмента. Зелёная линия — накопленная доля от 0 до 100%. Наведите курсор на столбец, чтобы увидеть сумму.</p></div></div></div><details><summary>Как сверить расчёт с Tableau</summary>
-      <p>Вклад выручки = (факт выручки − план выручки) × плановая валовая маржа. Вклад маржи = фактическая выручка × (фактическая маржа − плановая маржа). Сначала считаю оба вклада для каждой комбинации региона, категории и канала, затем суммирую. Так сохраняется разница в плановой марже сегментов. Итоги округляю после суммирования.</p>
-      <p>Возвраты относятся к месяцу заказа. Валовая прибыль равна чистой выручке за вычетом себестоимости с учётом возвращённого товара. В книге откройте Profit drivers и выберите регион. На сайте используются те же данные за июль.</p></details>
-    </section>
-
-    <section id="tableau-mix" class="wrap case-section">
-      <p class="eyebrow">04 / Sales mix · Tableau</p>
-      <h2>Что изменится, если маржа вырастет на 5 п.п.?</h2>
-      <p>В июле электроника дала 34,9% выручки, но только 19,3% валовой прибыли. По прибыли лидирует одежда. На вкладке Mix переключите Revenue на Gross profit. Категории на диаграмме Парето изменят порядок, а кольцо покажет вклад трёх каналов. Бирюзовым выделен Marketplace. На него приходится 28,3% выручки и 19,5% валовой прибыли.</p>
-      <figure class="case-figure"><a href="assets/northstar-mix.jpg?v=56862bd" target="_blank" rel="noopener"><img src="assets/northstar-mix.jpg?v=56862bd" width="1536" height="864" alt="Парето, структура прибыли по каналам и сценарий изменения маржи"></a><figcaption>Gross profit · +5 п.п. · July 2026</figcaption></figure>
-      <p>Нижний график рассчитывает отклонение прибыли от плана при неизменной выручке. При росте маржи на 5 п.п. во всех регионах дефицит снизится с 19 258 до 7 137 долларов. Латинская Америка останется дальше всех от цели. Это сценарий при заданных условиях.</p>
-      <div class="case-actions"><a class="primary-link" href="downloads/northstar-commerce-executive-demo.twbx?v=56862bd" download>Скачать книгу Tableau</a></div>
-      <h3>Как проверены метрики</h3>
-      <p>Возвраты сначала агрегированы по строке заказа. Затем 80 000 строк продаж сведены до уровня месяца, региона, категории и канала. На этом уровне каждая строка плана учитывается один раз. SQL-проверка охватывает 2 160 сочетаний за 24 месяца.</p>
-      <p><a href="https://github.com/KotovMaximY/bi-dashboard-portfolio/blob/main/review.sql">SQL-витрина</a> · <a href="https://github.com/KotovMaximY/bi-dashboard-portfolio/blob/main/verify.py">Проверки и расчёт Парето</a></p>
-    </section>
-    <section class="case-band" id="workbook" aria-labelledby="workbook-title">
-      <div class="wrap case-section">
-        <div class="case-intro">
-          <div>
-            <p class="eyebrow">Открыть проект</p>
-            <h2 id="workbook-title">Книга Tableau с данными</h2>
-          </div>
-          <p>Файл <code>.twbx</code> содержит книгу Tableau и четыре источника CSV. Откройте его в Tableau Desktop или Tableau Reader, чтобы воспользоваться фильтрами и переходами. Изображения выше — статичные превью.</p>
-        </div>
-        <a class="download-card" href="downloads/northstar-commerce-executive-demo.twbx?v=56862bd" download>
-          <strong>Скачать Northstar Commerce · Channel Performance</strong>
-          <span>Книга Tableau с данными · 2,0 МБ</span>
-        </a>
-        <p class="case-footnote">Компания, операции, планы и результаты в этом кейсе вымышлены. Показатели иллюстрируют проектирование дашборда и ход аналитического исследования.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap"><a href="index-ru.html">← Вернуться ко всем проектам</a></div>
-  </footer>
-</body>
-</html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Максим Котов · Tableau & Visiology</title><link rel="stylesheet" href="styles.css?v=gallery14"></head>
+<body><header><h1>Максим Котов <small>BI</small></h1><nav><a href="#northstar">Tableau</a><a href="#dashboards">Visiology</a><a href="index.html">EN</a></nav></header>
+<main><section id="northstar">
+<div class="headline"><h2>Northstar Commerce <small>Tableau</small></h2><a class="download" id="workbook" href="downloads/northstar-commerce-executive-demo.twbx" download>↓ Скачать книгу Tableau · TWBX</a></div>
+<figure id="overview"><figcaption><span>Выполнение плана</span><a href="assets/tableau-overview.png" target="_blank" rel="noopener">Оригинал ↗</a></figcaption>
+ <a class="shot" href="assets/tableau-overview.png" aria-label="Увеличить · Выполнение плана"><img src="assets/tableau-overview.png" width="1440" height="820" alt="Выполнение плана" ></a></figure>
+<figure id="deep-dive"><figcaption><span>Выручка за июль</span><a href="assets/tableau-revenue.png" target="_blank" rel="noopener">Оригинал ↗</a></figcaption>
+ <a class="shot" href="assets/tableau-revenue.png" aria-label="Увеличить · Выручка за июль"><img src="assets/tableau-revenue.png" width="1440" height="820" alt="Выручка за июль" loading="lazy"></a></figure>
+<figure id="profit"><figcaption><span>Факторы прибыли</span><a href="assets/tableau-profit.png" target="_blank" rel="noopener">Оригинал ↗</a></figcaption>
+ <a class="shot" href="assets/tableau-profit.png" aria-label="Увеличить · Факторы прибыли"><img src="assets/tableau-profit.png" width="1440" height="820" alt="Факторы прибыли" loading="lazy"></a></figure>
+<figure id="tableau-mix"><figcaption><span>Структура продаж и сценарий маржи</span><a href="assets/tableau-mix.png" target="_blank" rel="noopener">Оригинал ↗</a></figcaption>
+ <a class="shot" href="assets/tableau-mix.png" aria-label="Увеличить · Структура продаж и сценарий маржи"><img src="assets/tableau-mix.png" width="1440" height="820" alt="Структура продаж и сценарий маржи" loading="lazy"></a></figure></section>
+<section id="dashboards"><h2>Visiology</h2><div class="gallery"><figure id="redesign"><figcaption><span>Поток заявок · До</span><a href="assets/case-04-before.png" target="_blank" rel="noopener">Оригинал ↗</a></figcaption>
+ <a class="shot" href="assets/case-04-before.png" aria-label="Увеличить · Поток заявок · До"><img src="assets/case-04-before.png" width="2800" height="1600" alt="Поток заявок · До" loading="lazy"></a></figure>
+<figure id="after"><figcaption><span>Поток заявок · После</span><a href="assets/case-04-after.png" target="_blank" rel="noopener">Оригинал ↗</a></figcaption>
+ <a class="shot" href="assets/case-04-after.png" aria-label="Увеличить · Поток заявок · После"><img src="assets/case-04-after.png" width="2800" height="3900" alt="Поток заявок · После" loading="lazy"></a></figure>
+<figure id="portfolio"><figcaption><span>Мониторинг портфеля</span><a href="assets/case-01.png" target="_blank" rel="noopener">Оригинал ↗</a></figcaption>
+ <a class="shot" href="assets/case-01.png" aria-label="Увеличить · Мониторинг портфеля"><img src="assets/case-01.png" width="2300" height="5000" alt="Мониторинг портфеля" loading="lazy"></a></figure>
+<figure id="review"><figcaption><span>Проверка заявок</span><a href="assets/case-03.png" target="_blank" rel="noopener">Оригинал ↗</a></figcaption>
+ <a class="shot" href="assets/case-03.png" aria-label="Увеличить · Проверка заявок"><img src="assets/case-03.png" width="1400" height="2180" alt="Проверка заявок" loading="lazy"></a></figure>
+<figure id="calls"><figcaption><span>Обращения и обратные звонки</span><a href="assets/case-02.png" target="_blank" rel="noopener">Оригинал ↗</a></figcaption>
+ <a class="shot" href="assets/case-02.png" aria-label="Увеличить · Обращения и обратные звонки"><img src="assets/case-02.png" width="1920" height="2150" alt="Обращения и обратные звонки" loading="lazy"></a></figure></div></section></main>
+<footer>Во всех примерах использованы демонстрационные данные.</footer>
+<dialog><div class="tools"><a target="_blank" rel="noopener">Оригинал ↗</a><button id="zoom" data-fit="Целиком">100%</button><button>Закрыть ×</button></div><div class="viewport"><img alt=""></div></dialog>
+<script>
+const box=document.querySelector('dialog'),pic=box.querySelector('img');
+for(const a of document.querySelectorAll('.shot'))a.onclick=e=>{
+ if(e.ctrlKey||e.metaKey||e.shiftKey||!box.showModal)return;
+ e.preventDefault();pic.src=box.querySelector('a').href=a.href;pic.alt=a.firstChild.alt;box.showModal()
+};
+const zoom=box.querySelector('#zoom'),view=pic.parentElement; zoom.onclick=()=>{zoom.textContent=view.classList.toggle('actual')?zoom.dataset.fit:'100%'}; pic.onclick=()=>zoom.click();box.onclose=()=>{view.classList.remove('actual');zoom.textContent='100%'};box.onclick=e=>{if(e.target===box||(e.target.tagName==='BUTTON'&&e.target!==zoom))box.close()};
+if(location.hash==='#mix')location.replace('#tableau-mix');
+</script></body></html>

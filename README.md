@@ -10,9 +10,9 @@ Business intelligence dashboards designed to make performance easy to read and i
 
 The executive overview answers three questions: How did net revenue perform against plan? Where did the shortfall come from? What happened in July 2026? A linked deep dive connects regional comparisons with category and channel detail and a gross-to-net waterfall.
 
-[Explore July profit drivers online](https://kotovmaximy.github.io/bi-dashboard-portfolio/northstar-commerce.html#profit). The third Tableau dashboard reconciles gross profit variance by region, category and channel. Revenue and margin effects are calculated per segment before aggregation.
+[View the July profit dashboard](https://kotovmaximy.github.io/bi-dashboard-portfolio/northstar-commerce.html#profit). The third Tableau dashboard reconciles gross profit variance by region, category and channel. Revenue and margin effects are calculated per segment before aggregation.
 
-![Northstar Commerce executive overview: four KPIs, monthly actual versus plan, and regional variance](assets/northstar-overview.jpg)
+![Northstar Commerce executive overview: four KPIs, monthly actual versus plan, and regional variance](assets/tableau-overview.png)
 
 | Headline metric | Result |
 | --- | ---: |
@@ -23,7 +23,7 @@ The executive overview answers three questions: How did net revenue perform agai
 
 The monthly chart uses a shared, zero-based revenue axis. A red data-driven mark highlights the July 2026 plan gap and responds to the region filter. The July dashboard shows actual bars beside plan ticks, variance labels, a linked detail table, and a gross-to-net waterfall.
 
-![July 2026 deep dive: actual versus plan by region, revenue detail, and waterfall](assets/northstar-july-deep-dive.jpg)
+![July 2026 deep dive: actual versus plan by region, revenue detail, and waterfall](assets/tableau-revenue.png)
 
 **[View the case study](https://kotovmaximy.github.io/bi-dashboard-portfolio/northstar-commerce.html)** · **[Читать кейс на русском](https://kotovmaximy.github.io/bi-dashboard-portfolio/northstar-commerce-ru.html)** · **[Download the packaged Tableau workbook](downloads/northstar-commerce-executive-demo.twbx)**
 
@@ -35,10 +35,10 @@ The [portfolio site](https://kotovmaximy.github.io/bi-dashboard-portfolio/) also
 
 ## Sales mix and scenario analysis
 
-![Tableau sales mix and margin scenario](assets/northstar-mix.jpg)
+![Tableau sales mix and margin scenario](assets/tableau-mix.png)
 
 Open Mix in the packaged workbook. Revenue and Gross profit control the category Pareto and channel donut. The margin parameter changes the lower chart independently. Each percentage point adds 1% of current net revenue to gross profit. Sales, channel mix and planned profit remain fixed.
 
-The web companion ranks 18 category-channel pairs. Tableau compares six categories and shows the three channels separately.
+The gallery contains PNG exports. Open the workbook to use the filters and parameters.
 
 Run `python verify.py` from the repository with Python 3 and SQLite window functions. The script reads the three transactional and planning CSVs directly from the workbook, runs [review.sql](review.sql) in memory, verifies unique keys, return coverage, row counts and July totals, then prints category contributions, channel totals and regional scenarios for 0, 5 and 10 points.
